@@ -1,25 +1,25 @@
 class Repoweave < Formula
   desc "A cross-repo workspace manager"
   homepage "https://cwalv.github.io/repoweave/"
-  version "0.25.0"
+  version "0.26.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cwalv/repoweave/releases/download/v0.25.0/repoweave-aarch64-apple-darwin.tar.xz"
-      sha256 "54de0ccebc27d149e626067bdd4e3bc9e480a4718eebc8542230d309997db477"
+      url "https://github.com/cwalv/repoweave/releases/download/v0.26.1/repoweave-aarch64-apple-darwin.tar.xz"
+      sha256 "e28fe18538ec3f703facb5860cf06655441f056ec5ad68b85666210ee77d0feb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cwalv/repoweave/releases/download/v0.25.0/repoweave-x86_64-apple-darwin.tar.xz"
-      sha256 "6d192a5136a9453f49177e4e61051213dc4be36bc731ac34051e10a3b84fe316"
+      url "https://github.com/cwalv/repoweave/releases/download/v0.26.1/repoweave-x86_64-apple-darwin.tar.xz"
+      sha256 "c5812b4a87da647e0dbf6c3f316cf5d640672520d750e74d2b21e2546f3eb2f1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cwalv/repoweave/releases/download/v0.25.0/repoweave-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2d3af57b51fbf76ee162728d0e64c3fe3862e480306a93454e2a87ecaba02e47"
+      url "https://github.com/cwalv/repoweave/releases/download/v0.26.1/repoweave-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "837fb74d4de2ed7bf9c55f50755e44e81d9139347cc51ae2a653bb8920fe0e01"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cwalv/repoweave/releases/download/v0.25.0/repoweave-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fb93eb4cce53d074ee7be5aac85eac85b81a95645b947f90e6a803b581c9e98c"
+      url "https://github.com/cwalv/repoweave/releases/download/v0.26.1/repoweave-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4eea60e9e097336f9ffe51d4a676da5de4e017989fc4fe2a559395613eb74d2f"
     end
   end
   license "MIT"
